@@ -1,0 +1,41 @@
+# 构建产物目录
+/Debug/
+/Release/
+
+# Eclipse/CCS 项目元数据文件
+.ccsproject
+.cproject
+.project
+.settings/
+
+# SysConfig 生成的文件
+# 保留 .syscfg 文件本身，但忽略其生成物
+*.syscfg.c
+*.syscfg.h
+*.syscfg.json
+*.cmd.genlibs
+device_linker.cmd
+
+# 编译器和链接器生成的文件
+*.obj
+*.o
+*.d
+*.out
+*.map
+*.elf
+*.hex
+*.bin
+*.lst
+*.pp
+*linkInfo.xml
+
+# 目标配置文件
+/targetConfigs/
+
+# 其他工具文件
+.clangd
+
+# 临时文件
+*.bak
+*.tmp
+*~
